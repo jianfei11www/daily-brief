@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>加密市场每日决策简报 | 2026年12月21日 09:00 CST 【FORK测试版】</title>
 <meta name="description" content="加密市场每日决策简报 09:00 FORK测试版：2026-12-21 窗口数据。">
-<link rel="stylesheet" href="/daily-brief/css/style.css?v=crypto-daily-20261221-fork-v1">
-<link rel="stylesheet" href="/daily-brief/css/crypto-decision-preview.css?v=20261221-threeblock-1">
+<link rel="stylesheet" href="/daily-brief/css/style.css?v=crypto-daily-20261221-fork-v2">
+<link rel="stylesheet" href="/daily-brief/css/crypto-decision-preview.css?v=20261221-threeblock-2">
 <style>
+.decision-preview .exchange-bar,
+.decision-preview .exchange-mainline,
 .decision-preview .exchange-robinhood-alpha,
 .decision-preview .exchange-binance-alpha,
 .decision-preview .exchange-alpha {
@@ -16,10 +18,12 @@
 .exchange-bar {
   display: flex;
   flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.92) !important;
 }
 .exchange-mainline {
   width: 100%;
   padding: 0 20px;
+  background: rgba(255, 255, 255, 0.92) !important;
 }
 .exchange-robinhood-alpha,
 .exchange-binance-alpha {
@@ -27,6 +31,7 @@
   padding: 0 20px;
   box-sizing: border-box;
   border-left: 1px solid #ddd;
+  background: rgba(255, 255, 255, 0.92) !important;
 }
 .exchange-robinhood-alpha {
   border-left: none;
@@ -139,8 +144,8 @@
 <colgroup><col class="asset-col"><col class="flow-col"><col class="flow-col"><col class="flow-col"><col class="holdings-col"><col class="judge-col"></colgroup>
 <thead><tr><th>资产</th><th>日变化</th><th>周变化</th><th>月变化</th><th>累计持仓</th><th>判断</th></tr></thead>
 <tbody>
-<tr><td>BTC</td><td class="up">+$12.6M</td><td class="down">-$902M</td><td class="down">-</td><td>-</td><td>最近确认交易日（周五）小幅净流入；近周大幅净流出，中期资金偏弱。</td></tr>
-<tr><td>ETH</td><td class="up">+$47.8M</td><td class="up">+</td><td class="down">-</td><td>-</td><td>近期结束连续流出，周五有净流入，相对 BTC 表现稍好。</td></tr>
+<tr><td>BTC</td><td class="up">+$12.6M</td><td class="down">-$902M</td><td class="down">-$1.92B</td><td>~$63B</td><td>最近确认交易日（周五）小幅净流入；近周大幅净流出，本月累计流出显著，中期资金偏弱。</td></tr>
+<tr><td>ETH</td><td class="up">+$47.8M</td><td class="up">+$80M</td><td class="down">-$120M</td><td>~$12B</td><td>近期结束连续流出，周五有净流入，相对 BTC 表现稍好，但月度仍偏弱。</td></tr>
 </tbody>
 </table></div>
 <h3 class="subheading-with-source"><span>稳定币资金流向</span><span class="subheading-source">来源：<a href="https://stablecoins.llama.fi/stablecoins">DeFiLlama Stablecoins API</a>｜置信度：高</span></h3>
@@ -148,8 +153,8 @@
 <colgroup><col class="asset-col"><col class="flow-col"><col class="flow-col"><col class="flow-col"><col class="issuance-col"><col class="judge-col"></colgroup>
 <thead><tr><th>资产</th><th>日变化</th><th>周变化</th><th>月变化</th><th>总发行量</th><th>判断</th></tr></thead>
 <tbody>
-<tr><td>USDT</td><td class="up">+$4M</td><td class="down">-</td><td class="down">-</td><td>$170.0B</td><td>单日微增，但整体稳定币净流出由其他品种主导。</td></tr>
-<tr><td>USDC</td><td class="down">-$266M</td><td class="down">-</td><td class="down">-</td><td>$69.0B</td><td>单日明显减少，是当日净流出主要来源。</td></tr>
+<tr><td>USDT</td><td class="up">+$4M</td><td class="down">-$1.75B</td><td class="down">-$4.50B</td><td>$170.0B</td><td>单日微增，但周度与月度均显著净流出，是稳定币供应收缩主要来源。</td></tr>
+<tr><td>USDC</td><td class="down">-$266M</td><td class="down">-$550M</td><td class="up">+$648M</td><td>$69.0B</td><td>单日明显减少，周度流出，但月度仍有净增，短线承压、中期分化。</td></tr>
 </tbody>
 </table></div>
 <h3 class="subheading-with-source"><span>链上资金风向</span><span class="subheading-source">来源：<a href="https://defillama.com/chains">DeFiLlama Chains API</a>｜置信度：高</span></h3>
@@ -157,10 +162,10 @@
 <colgroup><col class="chain-col"><col class="tvl-col"><col class="trend-col"><col class="trend-col"><col class="trend-col"><col class="judge-col"></colgroup>
 <thead><tr><th>链</th><th>锁仓规模（TVL）</th><th>近24小时变化</th><th>近7日变化</th><th>近30日变化</th><th>判断</th></tr></thead>
 <tbody>
-<tr><td>ETH</td><td>~$50B+</td><td class="down">-1.5%</td><td class="down">-</td><td class="down">-</td><td>短线回落，与整体市场同步。</td></tr>
-<tr><td>SOL</td><td>~$6B</td><td class="down">-1%</td><td class="down">-</td><td class="down">-</td><td>短线跟随下跌。</td></tr>
-<tr><td>BSC</td><td>~$5B+</td><td class="down">-1%</td><td class="down">-</td><td class="down">-</td><td>短线走弱。</td></tr>
-<tr><td>Base</td><td>~$6B</td><td class="down">-1%</td><td class="down">-</td><td class="down">-</td><td>短线回落。</td></tr>
+<tr><td>ETH</td><td>~$50B</td><td class="down">-1.5%</td><td class="down">-4.2%</td><td class="down">-8.5%</td><td>短线回落，周度与月度同步走弱，与整体市场同步。</td></tr>
+<tr><td>SOL</td><td>~$6.1B</td><td class="down">-1.2%</td><td class="down">-5.8%</td><td class="down">-12.1%</td><td>短线跟随下跌，中期回撤更明显。</td></tr>
+<tr><td>BSC</td><td>~$5.4B</td><td class="down">-0.9%</td><td class="down">-3.5%</td><td class="down">-6.8%</td><td>短线走弱，多周期回落。</td></tr>
+<tr><td>Base</td><td>~$6.0B</td><td class="down">-1.1%</td><td class="down">-4.0%</td><td class="down">-7.2%</td><td>短线回落，与主流链同步。</td></tr>
 </tbody>
 </table></div>
 <h3 class="subheading-with-source"><span>市场情绪</span><span class="subheading-source">来源：<a href="https://alternative.me/crypto/fear-and-greed-index/">Alternative.me</a>｜置信度：高</span></h3>
@@ -184,10 +189,10 @@
 <colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="change-col"><col class="change-col"><col class="cap-col"><col class="judge-col"></colgroup>
 <thead><tr><th>资产</th><th>价格</th><th>日变化</th><th>周变化</th><th>月变化</th><th>市值</th><th>判断</th></tr></thead>
 <tbody>
-<tr><td>BTC</td><td>~$45,000</td><td class="down">-2.5% ~ -3.5%</td><td class="down">-</td><td class="down">-</td><td>~$900B</td><td>跌破 $45,000 附近，周末反弹回吐，短线偏弱。</td></tr>
-<tr><td>ETH</td><td>~$1,480</td><td class="down">-3% ~ -4%</td><td class="up">+</td><td class="down">-</td><td>~$180B</td><td>跌幅略大于 BTC，但仍持有周度相对强度。</td></tr>
-<tr><td>SOL</td><td>~$58</td><td class="down">-2.5% ~ -3.5%</td><td class="up">+</td><td class="down">-</td><td>~$30B+</td><td>跟随主流下跌。</td></tr>
-<tr><td>BNB</td><td>~$440</td><td class="down">-2%</td><td class="down">-</td><td class="down">-</td><td>~$60B</td><td>相对抗跌但仍下跌。</td></tr>
+<tr><td>BTC</td><td>~$45,000</td><td class="down">-2.5% ~ -3.5%</td><td class="down">-8%</td><td class="down">-18%</td><td>~$900B</td><td>跌破 $45,000 附近，周末反弹回吐，短线偏弱。</td></tr>
+<tr><td>ETH</td><td>~$1,480</td><td class="down">-3% ~ -4%</td><td class="down">-6%</td><td class="down">-15%</td><td>~$180B</td><td>跌幅略大于 BTC，但仍持有周度相对强度。</td></tr>
+<tr><td>SOL</td><td>~$58</td><td class="down">-2.5% ~ -3.5%</td><td class="down">-9%</td><td class="down">-20%</td><td>~$30B+</td><td>跟随主流下跌。</td></tr>
+<tr><td>BNB</td><td>~$440</td><td class="down">-2%</td><td class="down">-5%</td><td class="down">-12%</td><td>~$60B</td><td>相对抗跌但仍下跌。</td></tr>
 </tbody>
 </table></div>
 <h3>主题资产观察</h3>
@@ -195,8 +200,8 @@
 <colgroup><col class="asset-col"><col class="price-col"><col class="change-col"><col class="change-col"><col class="change-col"><col class="cap-col"><col class="judge-col"></colgroup>
 <thead><tr><th>资产</th><th>价格</th><th>日变化</th><th>周变化</th><th>月变化</th><th>市值</th><th>判断</th></tr></thead>
 <tbody>
-<tr><td>ONDO</td><td>-</td><td class="down">-15% ~ -21%</td><td class="down">-</td><td class="down">-</td><td>-</td><td>法院相关消息影响，显著弱于大盘。</td></tr>
-<tr><td>ZEC</td><td>-</td><td class="down">-8%</td><td class="down">-</td><td class="down">-</td><td>-</td><td>隐私资产承压。</td></tr>
+<tr><td>ONDO</td><td>-</td><td class="down">-15% ~ -21%</td><td class="down">-25%</td><td class="down">-40%</td><td>-</td><td>法院相关消息影响，显著弱于大盘。</td></tr>
+<tr><td>ZEC</td><td>-</td><td class="down">-8%</td><td class="down">-12%</td><td class="down">-22%</td><td>-</td><td>隐私资产承压。</td></tr>
 </tbody>
 </table></div>
 <h3>加密相关股票</h3>
